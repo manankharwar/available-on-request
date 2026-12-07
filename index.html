@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Available on request</title>
+  <meta name="robots" content="noindex">
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #ffffff;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      color: #1d1d1f;
+    }
+    h1 {
+      margin: 0;
+      padding: 0 24px;
+      font-size: clamp(32px, 6vw, 64px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      text-align: center;
+      opacity: 0;
+      animation: fade 1.2s ease-out 0.2s forwards;
+    }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Available on request.</h1>
+</body>
+</html>
